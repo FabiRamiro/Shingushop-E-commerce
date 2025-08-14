@@ -1,0 +1,173 @@
+/* Estilos para los gráficos */
+.chart-container {
+    max-width: 600px;
+    margin-bottom: 20px;
+}
+
+body {
+    background-color: #f5f7fa;
+    color: #333333;
+}
+
+.container {
+    max-width: 960px;
+    margin: 0 auto;
+}
+
+.chart-container {
+    width: 100%;
+    max-width: 600px;
+    margin: 20px auto;
+}
+
+.chart-container-sm {
+    width: 100%;
+    max-width: 300px;
+    margin: 20px auto;
+}
+
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 20px;
+}
+
+.navbar-brand {
+    font-size: 20px;
+}
+
+.navbar-text {
+    display: flex;
+    align-items: center;
+    font-size: 14px;
+    color: #ffffff;
+}
+
+.text-purple {
+    color: purple !important;
+}
+
+.btn-primary {
+    background-color: #5e35b1;
+    border-color: #5e35b1;
+}
+
+.btn-danger {
+    background-color: #e53935;
+    border-color: #e53935;
+}
+
+.table {
+    background-color: #ffffff;
+}
+
+.table th {
+    background-color: #5e35b1;
+    color: #ffffff;
+}
+
+.table td {
+    border-color: #5e35b1;
+}
+
+.table .btn {
+    margin-right: 5px;
+}
+.text-center {
+    text-align: center;
+}
+
+.text-primary {
+    color: #007bff;
+}
+
+.text-purple {
+    color: #800080;
+}
+
+/* Estilo del form create */
+
+.container {
+    max-width: 400px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.custom-form .form-group label {
+    color: #800080;
+}
+
+.custom-form .form-control {
+    border-color: #800080;
+}
+
+.custom-form .btn-success {
+    background-color: #007bff;
+    border-color: #007bff;
+}
+
+.custom-form .btn-success:hover {
+    background-color: #0056b3;
+    border-color: #0056b3;
+}
+
+/* Estilo del form update */
+
+.container {
+    max-width: 400px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.custom-form .form-group label {
+    color: #800080;
+}
+
+.custom-form .form-control {
+    border-color: #800080;
+}
+
+.custom-form .btn-success {
+    background-color: #007bff;
+    border-color: #007bff;
+}
+
+.custom-form .btn-success:hover {
+    background-color: #0056b3;
+    border-color: #0056b3;
+}
+
+.custom-form {
+    max-width: 400px;
+    margin: 0 auto;
+    margin-top: 50px;
+    background-color: #f7f7f7;
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+}
+
+.custom-form label {
+    font-weight: bold;
+    color: #333;
+}
+
+.custom-form .form-control {
+    margin-bottom: 15px;
+}
+
+.custom-form .btn-success {
+    background-color: #9c27b0;
+    border-color: #9c27b0;
+}
+
+.custom-form .btn-primary {
+    background-color: #9c27b0;
+    border-color: #9c27b0;
+}
+
+.custom-form .btn-secondary {
+    background-color: #ccc;
+    border-color: #ccc;
+}
